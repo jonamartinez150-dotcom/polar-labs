@@ -4,13 +4,13 @@
 
 ## Restricciones actuales conocidas
 - Capital inicial disponible: muy limitado o nulo.
-- Ventaja: conocimiento de primera mano del entorno petrolero y acceso autorizado al canal comercial de SAP Emergencias Médicas.
-- Comisión comercial acordada para SAP: 5%.
+- Ventaja: conocimiento de primera mano del entorno petrolero y autorización para desarrollar el canal comercial de **AEM Emergencias Médicas**.
+- Comisión comercial acordada para AEM: 5%.
 - Activos digitales en exploración: GitHub, contenido financiero y desarrollo de videojuegos. Se mantienen en espera hasta que exista evidencia de tracción o una decisión explícita de priorización.
 
 ## Secuencia
 ### Fase 1 — Caja y validación
-Vender un servicio existente antes de financiar un producto nuevo. Para SAP: identificar empresas objetivo, decisores, necesidad de cobertura, zona, alcance requerido y proceso de contratación. Toda promesa comercial debe estar respaldada por la capacidad operativa y documentación vigente de SAP.
+Vender un servicio existente antes de financiar un producto nuevo. Para AEM: identificar empresas objetivo, decisores, necesidad de cobertura, zona, alcance requerido y proceso de contratación. Toda promesa comercial debe estar respaldada por la capacidad operativa y documentación vigente de AEM.
 
 ### Fase 2 — Encontrar un problema repetible
 En cada conversación comercial, registrar tareas manuales, demoras, errores, costos y necesidades que se repiten. Buscar un problema con comprador y presupuesto.
@@ -29,4 +29,4 @@ Estandarizar adquisición, entrega, soporte y cobro. Reinvertir solo en canales 
 - No se puede entregar de forma legal, segura y consistente.
 
 ## Decisión vigente
-Un único frente activo: generar oportunidades comerciales B2B para SAP y usar el aprendizaje del mercado para elegir el primer producto escalable. No construir software todavía.
+Un único frente activo: generar oportunidades comerciales B2B para AEM y usar el aprendizaje del mercado para elegir el primer producto escalable. No construir software todavía.
