@@ -6,7 +6,7 @@
 No perseguimos ideas: buscamos problemas por los que alguien ya esté dispuesto a pagar. Validamos con clientes antes de desarrollar. Un proyecto activo a la vez.
 
 ## Prioridad inicial
-1. **Ingresos cercanos:** desarrollar el canal comercial de SAP Emergencias Médicas con prospección B2B y seguimiento medible.
+1. **Ingresos cercanos:** desarrollar el canal comercial de **AEM (AEM Emergencias Médicas)** con prospección B2B y seguimiento medible.
 2. **Producto escalable:** detectar un problema repetido en operaciones, contratistas o servicios B2B y validar una solución pequeña antes de programarla.
 3. **Distribución:** documentar aprendizajes y construir audiencia solo cuando ayude a conseguir clientes.
 
@@ -31,4 +31,4 @@ No perseguimos ideas: buscamos problemas por los que alguien ya esté dispuesto 
 - `operations/`: métricas y ejecución semanal.
 
 ## Estado
-Repositorio inicializado. Próximo hito: convertir la oportunidad comercial inicial en una oferta concreta, lista de prospectos y primeras reuniones.
+Repositorio inicializado. Próximo hito: convertir la oportunidad comercial de AEM en una oferta concreta, lista de prospectos y primeras reuniones.
